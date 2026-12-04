@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-03",
-  "generated": "2026-12-03T11:43:31.955Z",
+  "day": "2026-12-04",
+  "generated": "2026-12-04T18:06:23.641Z",
   "event": {
     "id": "migration",
     "label": "Void whale migration",
     "dropMultiplier": 2,
     "headline": "Void whales migrating through the lanes. Expect excrement."
   },
-  "featuredPlot": 79
+  "featuredPlot": 95
 }
