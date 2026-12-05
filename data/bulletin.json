@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-04",
-  "generated": "2026-12-04T18:06:23.641Z",
+  "day": "2026-12-05",
+  "generated": "2026-12-05T18:07:52.425Z",
   "event": {
-    "id": "migration",
-    "label": "Void whale migration",
-    "dropMultiplier": 2,
-    "headline": "Void whales migrating through the lanes. Expect excrement."
+    "id": "scrapstorm",
+    "label": "Scrap storm",
+    "dropMultiplier": 3,
+    "headline": "Ion storm shredding derelicts. Scrap everywhere. Helmets mandatory."
   },
-  "featuredPlot": 95
+  "featuredPlot": 66
 }
