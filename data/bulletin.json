@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-06",
-  "generated": "2026-12-06T17:57:57.495Z",
+  "day": "2026-12-07",
+  "generated": "2026-12-07T22:58:53.725Z",
   "event": {
-    "id": "migration",
-    "label": "Void whale migration",
-    "dropMultiplier": 2,
-    "headline": "Void whales migrating through the lanes. Expect excrement."
+    "id": "lockdown",
+    "label": "Corp lockdown",
+    "dropMultiplier": 0.5,
+    "headline": "Lockdown in effect. Drops reduced. Remain productive."
   },
-  "featuredPlot": 155
+  "featuredPlot": 61
 }
