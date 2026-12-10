@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-08",
-  "generated": "2026-12-08T21:26:31.106Z",
+  "day": "2026-12-10",
+  "generated": "2026-12-10T00:11:07.434Z",
   "event": {
-    "id": "scrapstorm",
-    "label": "Scrap storm",
-    "dropMultiplier": 3,
-    "headline": "Ion storm shredding derelicts. Scrap everywhere. Helmets mandatory."
+    "id": "calm",
+    "label": "Dead calm on the spine",
+    "dropMultiplier": 1,
+    "headline": "Corp Weather: nothing moves. Productivity expected."
   },
-  "featuredPlot": 47
+  "featuredPlot": 65
 }
