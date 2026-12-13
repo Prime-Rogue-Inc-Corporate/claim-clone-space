@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-12",
-  "generated": "2026-12-12T02:34:31.383Z",
+  "day": "2026-12-13",
+  "generated": "2026-12-13T01:16:03.261Z",
   "event": {
-    "id": "scrapstorm",
-    "label": "Scrap storm",
-    "dropMultiplier": 3,
-    "headline": "Ion storm shredding derelicts. Scrap everywhere. Helmets mandatory."
+    "id": "lockdown",
+    "label": "Corp lockdown",
+    "dropMultiplier": 0.5,
+    "headline": "Lockdown in effect. Drops reduced. Remain productive."
   },
-  "featuredPlot": 138
+  "featuredPlot": 167
 }
