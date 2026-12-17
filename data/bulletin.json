@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-16",
-  "generated": "2026-12-16T19:30:06.902Z",
+  "day": "2026-12-17",
+  "generated": "2026-12-17T15:52:23.876Z",
   "event": {
     "id": "scrapstorm",
     "label": "Scrap storm",
     "dropMultiplier": 3,
     "headline": "Ion storm shredding derelicts. Scrap everywhere. Helmets mandatory."
   },
-  "featuredPlot": 76
+  "featuredPlot": 123
 }
