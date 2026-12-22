@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-21",
-  "generated": "2026-12-21T19:09:53.935Z",
+  "day": "2026-12-22",
+  "generated": "2026-12-22T16:56:00.191Z",
   "event": {
-    "id": "calm",
-    "label": "Dead calm on the spine",
-    "dropMultiplier": 1,
-    "headline": "Corp Weather: nothing moves. Productivity expected."
+    "id": "migration",
+    "label": "Void whale migration",
+    "dropMultiplier": 2,
+    "headline": "Void whales migrating through the lanes. Expect excrement."
   },
-  "featuredPlot": 157
+  "featuredPlot": 81
 }
