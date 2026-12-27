@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-26",
-  "generated": "2026-12-26T15:44:45.974Z",
+  "day": "2026-12-27",
+  "generated": "2026-12-27T16:20:03.634Z",
   "event": {
-    "id": "lockdown",
-    "label": "Corp lockdown",
-    "dropMultiplier": 0.5,
-    "headline": "Lockdown in effect. Drops reduced. Remain productive."
+    "id": "calm",
+    "label": "Dead calm on the spine",
+    "dropMultiplier": 1,
+    "headline": "Corp Weather: nothing moves. Productivity expected."
   },
-  "featuredPlot": 76
+  "featuredPlot": 62
 }
